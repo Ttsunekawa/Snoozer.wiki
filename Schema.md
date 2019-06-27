@@ -34,7 +34,7 @@
 ***
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| player_id       | integer   | not null, foreign key     |
+| user_id       | integer   | not null, foreign key     |
 | team_id         | integer   | not null, foreign key    |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -83,14 +83,14 @@
 | id              | integer   | not null, primary key     |
 | rushing_attempts | integer | |
 | rushing_yards | integer | |
-| rushing_average | integer | |
+| rushing_average | float | |
 | rushing_long| integer| |
-| rushing_touchdown | integer | |
+| rushing_touchdowns | integer | |
 | targets | integer | |
 | receiving_yards | integer | |
-| receiving_average | integer | |
+| receiving_average | float | |
 | receiving_long | integer| |
-| receiving_touchdown | integer | |
+| receiving_touchdowns | integer | |
 |player_id|integer|not null, foreign_key|
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
