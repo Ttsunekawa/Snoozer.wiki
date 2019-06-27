@@ -1,4 +1,4 @@
-#  **Database Schema for Sleeper App**
+#  **Database Schema for Snoozer**
 
 ### `users`
 
