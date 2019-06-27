@@ -24,6 +24,9 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | name            | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
 
 
 ### `users_team`
@@ -33,6 +36,9 @@
 |-----------------|-----------|---------------------------|
 | player_id       | integer   | not null, foreign key     |
 | team_id         | integer   | not null, foreign key    |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
 
 * index on `[player_id, team_id], unique: true`
 
@@ -45,6 +51,9 @@
 | name            | string    | not null                  |
 | league_id       | integer   | not null, foreign key                  |
 | user_id         | integer   | not null, foreign key                 | 
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
 
 
 ### `players`
@@ -55,8 +64,16 @@
 |id| integer| not null, primary|
 |first_name|string|not null|
 |last_name|string|not null|
+|age|integer||
+|height|integer||
+|weight|integer||
 |photo_url|string||
 |position|string||
+|team|string||
+|experience|integer||
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
 
 ### `stats`
 
@@ -75,3 +92,5 @@
 | receiving_long | integer| |
 | receiving_touchdown | integer | |
 |player_id|integer|not null, foreign_key|
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
