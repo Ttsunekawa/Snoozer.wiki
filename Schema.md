@@ -34,7 +34,7 @@
 | player_id       | integer   | not null, foreign key     |
 | team_id         | integer   | not null, foreign key    |
 
-* index on [player_id, team_id], unique: true
+* index on `[player_id, team_id], unique: true`
 
 ### `teams`
 
