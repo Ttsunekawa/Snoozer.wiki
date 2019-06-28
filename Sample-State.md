@@ -32,26 +32,6 @@
         teamIds: [13, 24, 19, 34, 70, 1, 3 , 2, 9]   
       }
     },
-    users_teams: {
-      10: {
-        id: 10,
-        teamId: 13,
-        leagueId: 13,
-        userId: 3
-      },
-      15: {
-        id: 15,
-        teamId: 3,
-        leagueId: 22,
-        userId: 2
-      },
-      17: {
-        id: 17,
-        teamId: 5,
-        leagueId: 52,
-        userId: 1
-      },
-    },
     teams: {
       1: {
         id: 1,
