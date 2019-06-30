@@ -34,7 +34,7 @@
 ***
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| user_id       | integer   | not null, foreign key     |
+| player_id       | integer   | not null, foreign key     |
 | team_id         | integer   | not null, foreign key    |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -71,16 +71,6 @@
 |position|string||
 |team|string||
 |experience|integer||
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
-
-
-### `stats`
-
-***
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
 | rushing_attempts | integer | |
 | rushing_yards | integer | |
 | rushing_average | float | |
@@ -91,6 +81,7 @@
 | receiving_average | float | |
 | receiving_long | integer| |
 | receiving_touchdowns | integer | |
-|player_id|integer|not null, foreign_key|
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+
