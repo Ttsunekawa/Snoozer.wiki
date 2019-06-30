@@ -1,4 +1,4 @@
-Welcome to the SleeperApp wiki!
+Welcome to the Snoozer wiki!
 
 * [Backend Routes](https://github.com/Ttsunekawa/Snoozer/wiki/Backend-routes)
 * [Frontend Routes](https://github.com/Ttsunekawa/Snoozer/wiki/Frontend-routes)
