@@ -60,6 +60,15 @@
         position: "Running Back",
         team: "New York Giants",
         experience: 1
+        rushing_attempts: 230,
+        rushing_yards: 1231,
+        rushing_average: 5.1,
+        rushing_touchdowns: 11,
+        targets: 100,
+        receiving_yards: 700,
+        receiving_average: 15.3,
+        receiving_long: 71,
+        receiving_touchdowns: 5,
       },
       2: {
         id: 2,
@@ -72,24 +81,6 @@
         position: "Running Back",
         team: "Los Angeles Rams",
         experience: 3
-      },
-    },
-    stats:{
-      1: {
-        id: 1,
-        rushing_attempts: 230,
-        rushing_yards: 1231,
-        rushing_average: 5.1,
-        rushing_touchdowns: 11,
-        targets: 100,
-        receiving_yards: 700,
-        receiving_average: 15.3,
-        receiving_long: 71,
-        receiving_touchdowns: 5,
-        player_id: 1
-      }
-      2: {
-        id: 2,
         rushing_attempts: 230,
         rushing_yards: 1131,
         rushing_average: 4.7,
@@ -99,7 +90,6 @@
         receiving_average: 17.3,
         receiving_long: 61,
         receiving_touchdowns: 7,
-        player_id: 2
       }
     }
   },
@@ -110,4 +100,4 @@
     login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 25 }
-}```
+}
