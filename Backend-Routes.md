@@ -23,7 +23,7 @@
 
 * `GET /api/leagues/:id` - returns a league
 * `POST /api/leagues` - create a new league
-* 'DELETE /api/leagues/:id` - remove a league
+* `DELETE /api/leagues/:id` - remove a league
 * `PATCH /api/leagues/:id` - update a league
 
 ## **teams**
