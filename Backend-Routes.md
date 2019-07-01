@@ -27,7 +27,7 @@
 * `PATCH /api/leagues/:id` - update a league
 
 ## **teams**
-
+* `POST /api/teams:id` - create a team 
 * `PATCH /api/teams/:id` - update a team
 
 Note: `Team` will be instantiated on the creation of a league, so there will be no need to have a `POST`.
