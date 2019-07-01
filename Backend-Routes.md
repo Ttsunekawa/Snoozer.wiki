@@ -14,6 +14,10 @@
 * `GET /api/users` - returns the user information
 * `POST /api/users` - signs a new user up
 
+## **users_teams**
+
+
+
 ## **session**
 
 * `POST /api/session` - log in
@@ -27,11 +31,10 @@
 * `PATCH /api/leagues/:id` - update a league
 
 ## **teams**
-* `POST /api/teams:id` - create a team 
-* `PATCH /api/teams/:id` - update a team
-
-Note: `Team` will be instantiated on the creation of a league, so there will be no need to have a `POST`.
-Note2: Deleting will not be an option since a league will need the required number of teams to function.
+* `POST /api/leagues/:leagueid/teams/:id` - create a team 
+* `PATCH /api/leagues/:leagueid/teams/:id` - update a team
+* `GET /api/leagues/:leagueid/teams/` - get all teams
+* `GET /api/leagues/:leagueid/teams/:id` - get individual team
 
 ## **players**
 
