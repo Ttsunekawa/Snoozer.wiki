@@ -24,12 +24,14 @@
       1: {
         id: 1,
         name: "No Punt Intended",
-        teamIds: [41, 63, 2, 33, 11, 53],        
+        teamIds: [41, 63, 2, 33, 11, 53], 
+        commissioner: 1
       },
       2: {
         id: 2,
         name: "The League",
-        teamIds: [13, 24, 19, 34, 70, 1, 3 , 2, 9]   
+        teamIds: [13, 24, 19, 34, 70, 1, 3 , 2, 9],
+        commissioner: 1   
       }
     },
     teams: {
